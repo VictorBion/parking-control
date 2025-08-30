@@ -17,30 +17,29 @@ public class ParkingSpotModel {
     @GeneratedValue(strategy = GenerationType.AUTO)
     private UUID id;
 
-    @Column(unique = true, length = 10)
+    @Column(nullable = false, unique = true, length = 10)
     private String parkingSpotNumber;
 
-    @Column(unique = true, length = 7)
+    @Column(nullable = false,unique = true, length = 7)
     private String licensePlateCar;
 
-    @Column(length = 70)
+    @Column(nullable = false, length = 70)
     private String brandCar;
 
-    @Column(length = 70)
+    @Column(nullable = false, length = 70)
     private String modelCar;
 
-    @Column(length = 70)
+    @Column(nullable = false, length = 70)
     private String colorCar;
-
 
     private LocalDateTime resgistrationDate;
 
-    @Column(length = 130)
+    @Column(nullable = false, length = 130)
     private String responsibleName;
 
-    @Column(length = 30)
+    @Column(nullable = false, length = 30)
     private String apartment;
 
-    @Column(length = 30)
+    @Column(nullable = false, length = 30)
     private String block;
 }
